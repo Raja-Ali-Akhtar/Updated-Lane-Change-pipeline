@@ -1,0 +1,49 @@
+﻿# ---- Virtual Environments ----
+.venv/
+venv/
+env/
+
+# ---- Python Cache ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+
+# ---- Large Data ----
+data/
+*.zip
+
+# ---- Output Directory ----
+output/
+*.log
+
+# ---- Test Videos (keep sample videos if needed, exclude large ones) ----
+# Uncomment the line below if you don't want to commit video files
+*.mp4
+
+# ---- Model Files (large files, provide download instructions) ----
+models/*.pth
+models/*.pt
+models/*.task
+# Keep the models directory structure and README
+!models/.gitkeep
+!models/README.md
+
+# ---- UFLDv2 Model Weights ----
+Ultra-Fast-Lane-Detection-v2/weights/*.pth
+Ultra-Fast-Lane-Detection-v2/weights/*.pt
+# Keep weights directory structure
+!Ultra-Fast-Lane-Detection-v2/weights/.gitkeep
+!Ultra-Fast-Lane-Detection-v2/weights/README.md
+
+# ---- Jupyter Notebook Checkpoints ----
+.ipynb_checkpoints/
+
+# ---- IDE Settings ----
+.vscode/
+.idea/
